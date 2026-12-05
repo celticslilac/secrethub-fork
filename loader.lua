@@ -1,13 +1,13 @@
--- loader.lua  —  universal bootstrap for YOUR hub
+-- loader.lua  â€”  universal bootstrap for YOUR hub
 -- Give users ONE link:
 --   loadstring(game:HttpGet("<RAW_BASE>/loader.lua"))()
 -- It reads the current PlaceId and pulls the matching game module from YOUR repo.
 
 --========================= EDIT THESE =========================--
-local RAW_BASE = "https://raw.githubusercontent.com/<YOUR_USER>/<YOUR_REPO>/main"
+local RAW_BASE = "https://raw.githubusercontent.com/celticslilac/secrethub-fork/main"
 -- NOTE: raw.githubusercontent is CDN-cached ~5 min, so pushes are NOT instant.
 -- For near-instant updates use jsDelivr instead (and drop the ?v= cache-bust below):
---   local RAW_BASE = "https://cdn.jsdelivr.net/gh/<YOUR_USER>/<YOUR_REPO>@latest"
+--   local RAW_BASE = "https://cdn.jsdelivr.net/gh/celticslilac/secrethub-fork@latest"
 
 -- Map each game's PlaceId -> its module in this repo.
 local GAMES = {

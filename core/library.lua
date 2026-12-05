@@ -1,11 +1,11 @@
 return function(C0)
--- Fork: base URL of YOUR repo (find-replace <YOUR_USER>/<YOUR_REPO> across the repo).
-local RAW_BASE = "https://raw.githubusercontent.com/<YOUR_USER>/<YOUR_REPO>/main"
+-- Fork: base URL of YOUR repo (find-replace celticslilac/secrethub-fork across the repo).
+local RAW_BASE = "https://raw.githubusercontent.com/celticslilac/secrethub-fork/main"
 -- Fork: load the shared theme. Falls back to the original hardcoded colors if it fails.
 local Theme
 do
 	local ok, result = pcall(function()
-		return loadstring(game:HttpGet(RAW_BASE .. "/core/theme.lua"))()
+		return loadstring(game:HttpGet(RAW_BASE .. "/core/theme.lua?v=" .. tostring(os.time())))()
 	end)
 	Theme = (ok and type(result) == "table") and result or nil
 end
@@ -12428,7 +12428,7 @@ end
 
 
 (function()
-local U0 = RAW_BASE .. "/core/engine.lua"
+local U0 = RAW_BASE .. "/core/engine.lua?v=" .. tostring(os.time())
 local B0 = {
     [1] = 0x43534833,
     [2] = Protected, [3] = Runtime,

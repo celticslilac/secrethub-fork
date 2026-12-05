@@ -24,7 +24,7 @@ do
 				if type(response) == "string" and #response > 0 then
 					return response
 				end
-				response = game:HttpGet("https://raw.githubusercontent.com/<YOUR_USER>/<YOUR_REPO>/main/core/library.lua")
+				response = game:HttpGet("https://raw.githubusercontent.com/celticslilac/secrethub-fork/main/core/library.lua?v=" .. tostring(os.time()))
 				return response
 			end
 
@@ -24780,7 +24780,7 @@ if enabled then
     end)
     task.wait(1.5)
     local ok, source = pcall(function()
-        return game:HttpGet("https://raw.githubusercontent.com/<YOUR_USER>/<YOUR_REPO>/main/loader.lua")
+        return game:HttpGet("https://raw.githubusercontent.com/celticslilac/secrethub-fork/main/loader.lua?v=" .. tostring(os.time()))
     end)
     if ok and type(source) == "string" then
         local chunk = loadstring(source)
