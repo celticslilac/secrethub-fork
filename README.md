@@ -34,7 +34,7 @@ A theme change in `core/theme.lua` restyles all three games at once.
 
 ## Making it call YOUR repo instead of the original author's
 
-Right now the real scripts still point at `tienkhanh1`'s GitHub. There are
+Right now the real scripts still point at old GitHub. There are
 **three** author URLs to repoint (everything else is Roblox's own API and is fine):
 
 | # | File (original line) | Change to |
