@@ -1,0 +1,11 @@
+# backups / scratch
+*.bak
+*.orig
+*.tmp
+*.pre-purge.lua
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,11 @@
+{
+  "hub": "SecretHub",
+  "version": "0.1.0",
+  "modules": {
+    "library": "0.1.0",
+    "engine": "0.1.0",
+    "steal-an-egg": "0.1.0",
+    "game-two": "0.1.0",
+    "game-three": "0.1.0"
+  }
+}
